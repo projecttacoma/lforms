@@ -64,7 +64,7 @@
     "deep-equal": "^2.2.3",
     "fast-copy": "^3.0.1",
     "fhirpath": "^4.8.0",
-    "htmlparser2": "^10.0.0",
+    "htmlparser2": "^12.0.0",
     "jquery": "^3.7.1",
     "markdown-it": "^14.2.0",
     "moment": "2.29.4",
@@ -76,7 +76,7 @@
     "zone.js": "~0.15.0"
   },
   "devDependencies": {
-    "@angular-devkit/build-angular": "^20.3.24",
+    "@angular-devkit/build-angular": "^22.3.2",
     "@angular-devkit/core": "^20.3.24",
     "@angular-eslint/builder": "^20.1.0",
     "@angular-eslint/eslint-plugin": "^20.1.0",
